@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Privacy Policy — Arrival Alarm</title>
+  <meta name="description" content="Privacy Policy for Arrival Alarm — never miss your stop.">
+  <style>
+    :root{--bg:#f7f9fb;--card:#ffffff;--accent:#0077cc;--text:#111827;--muted:#6b7280}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;margin:0;background:var(--bg);color:var(--text);line-height:1.6}
+    header{background:linear-gradient(90deg,var(--accent),#005ea6);color:#fff;padding:28px 20px}
+    header h1{margin:0;font-size:24px}
+    main{max-width:900px;margin:28px auto;padding:0 16px}
+    .card{background:var(--card);border-radius:10px;padding:22px;box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+    h2{color:var(--accent);margin-top:0}
+    p{margin:12px 0}
+    ul{margin:8px 0 16px 20px}
+    footer{max-width:900px;margin:18px auto;text-align:center;color:var(--muted);font-size:13px}
+    a{color:var(--accent);text-decoration:none}
+    .small{font-size:14px;color:var(--muted)}
+    .cta{display:inline-block;margin-top:12px;padding:10px 14px;background:var(--accent);color:#fff;border-radius:8px;text-decoration:none}
+    pre{background:#f3f4f6;padding:12px;border-radius:6px;overflow:auto}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Privacy Policy — Arrival Alarm</h1>
+    <div class="small">Last updated: <strong>[November 15, 2025]</strong></div>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>Introduction</h2>
+      <p>
+        Arrival Alarm (the “App”) is developed and provided by <strong>[jaimin panchal]</strong> (“we”, “us”, “our”).
+        This Privacy Policy explains how we collect, use, disclose, and protect your information when you use the Arrival Alarm Android application.
+      </p>
+
+      <h2>1. Information We Collect</h2>
+
+      <h3>1.1 Location information</h3>
+      <p>
+        The App requires access to your device location (GPS coordinates) only to provide its core functionality:
+        setting and triggering arrival alarms for destinations you mark on the map.
+        Location data is used locally on your device to detect proximity to saved stops.
+      </p>
+      <p><strong>We do not upload or share your precise location to our servers by default.</strong></p>
+
+      <h3>1.2 Device & diagnostic data</h3>
+      <p>
+        The App may collect non-identifiable device information (OS version, app version) and crash/error logs to improve stability.
+        This information is anonymized and used only for debugging and analytics if you opt-in.
+      </p>
+
+      <h3>1.3 No personal data required</h3>
+      <p>
+        The App does not require or collect personal identifiers such as name, phone number, email, contacts, photos, or messages to work.
+      </p>
+
+      <h2>2. How We Use Information</h2>
+      <ul>
+        <li>To detect proximity to a saved destination and trigger an alarm.</li>
+        <li>To save your local favorites (Home, Office, etc.) on the device only.</li>
+        <li>To analyze and fix crashes and improve app performance (if you opt-in to diagnostics).</li>
+      </ul>
+
+      <h2>3. Third-Party Services</h2>
+      <p>
+        We use the Google Maps SDK to show maps and Google AdMob to display ads (if enabled).
+        These services may collect data needed to operate (for example, AdMob may collect advertising identifiers).
+        We do not control third-party data collection — please review their privacy policies:
+      </p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+        <li><a href="https://support.google.com/admob/answer/9975783" target="_blank" rel="noopener">AdMob data & ads</a></li>
+      </ul>
+
+      <h2>4. Permissions</h2>
+      <p>The App may request these permissions:</p>
+      <ul>
+        <li><strong>Location (Foreground & Background)</strong> — required to detect arrival when app is in background or phone is locked.</li>
+        <li><strong>Ignore battery optimizations (optional)</strong> — improves reliability of background monitoring on some devices.</li>
+        <li><strong>Network / Internet</strong> — used to load map tiles and serve ads.</li>
+      </ul>
+
+      <h2>5. Data Storage & Retention</h2>
+      <p>
+        All core location-trigger logic and saved stops are stored locally on your device.
+        We do not store precise location history on remote servers by default.
+        If you enable optional backups or analytics, those features will be described and require your consent.
+      </p>
+
+      <h2>6. Your Rights (GDPR & CCPA)</h2>
+      <h3>GDPR (European users)</h3>
+      <p>
+        If you are in the European Economic Area (EEA), you have the right to access, correct, or delete your personal data.
+        Since the App does not collect personal identifiers by default, most requests can be satisfied by uninstalling the App or disabling permissions.
+      </p>
+      <h3>CCPA (California users)</h3>
+      <p>
+        California residents may request information about the categories of personal information we collect and request deletion of personal data.
+        We do not sell personal information. To exercise your rights, contact us at the email below.
+      </p>
+
+      <h2>7. Children’s Privacy</h2>
+      <p>The App is not intended for children under 13. We do not knowingly collect personal information from children.</p>
+
+      <h2>8. Security</h2>
+      <p>We use standard industry practices to protect data stored on your device. Because no transmission to our servers occurs by default, risk is minimized.</p>
+
+      <h2>9. Changes to this Policy</h2>
+      <p>We may update this policy occasionally. The “Last updated” date at the top will show the effective date. We encourage you to review this page periodically.</p>
+
+      <h2>10. Contact</h2>
+      <p>
+        For questions or data requests, contact the developer at:
+        <br><strong>[Developer Name]</strong>
+        <br>Email: <a href="mailto:[jaiminpanchal2412001@gmail.com]">[jaiminpanchal2412001@gmail.com]</a>
+      </p>
+
+      <p class="small">
+        <strong>Important:</strong> Replace bracketed placeholders above — <em>[DATE]</em>, <em>[Developer Name]</em>, and <em>[your-email@example.com]</em> — with your real values before publishing.
+      </p>
+
+      <a class="cta" href="mailto:[jaiminpanchal2412001@gmail.com]">Contact Support</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="small">© <span id="yr">[YEAR]</span> <strong>[Developer Name]</strong>. All rights reserved.</div>
+    <div class="small">Arrival Alarm — Location-based alarm app.</div>
+  </footer>
+
+  <script>
+    // auto-fill current year
+    (function(){ var y = new Date().getFullYear(); document.getElementById('yr').textContent = y; })();
+  </script>
+</body>
+  </html>
+  
